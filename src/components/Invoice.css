@@ -1,0 +1,88 @@
+@media print {
+  /* Reset and basic setup */
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    line-height: 1.4;
+    color: black;
+    background: white;
+  }
+
+  /* Hide non-printable elements */
+  .print-hidden,
+  nav,
+  button {
+    display: none !important;
+  }
+
+  /* Invoice container */
+  .invoice-container {
+    width: 100%;
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+  }
+
+  /* Invoice header */
+  .invoice-header {
+    margin-bottom: 30px;
+  }
+
+  .invoice-header h1 {
+    font-size: 24px;
+    color: black;
+    margin-bottom: 20px;
+    border-bottom: 2px solid black;
+    padding-bottom: 5px;
+  }
+
+  /* Guest information */
+  .guest-info {
+    margin-bottom: 30px;
+  }
+
+  .info-row {
+    margin-bottom: 10px;
+  }
+
+  .info-row strong {
+    font-weight: bold;
+    min-width: 150px;
+    display: inline-block;
+  }
+
+  /* Bill details */
+  .bill-details {
+    margin-top: 30px;
+  }
+
+  .bill-details h2 {
+    font-size: 18px;
+    margin-bottom: 15px;
+    border-bottom: 1px solid black;
+    padding-bottom: 5px;
+  }
+
+  .bill-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    padding-left: 20px;
+  }
+
+  /* Totals */
+  .total-amount,
+  .balance-due {
+    margin-top: 20px;
+    font-weight: bold;
+  }
+
+  .payment-status {
+    margin-top: 20px;
+  }
+}
